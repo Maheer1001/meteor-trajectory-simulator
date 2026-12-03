@@ -167,10 +167,8 @@ The tests are the quickest way to confirm a fresh clone is set up and everything
 **One command** (Windows; close the Unity Editor on this project first, as Unity will not open a project twice):
 
 ```powershell
-.
-un-tests.ps1                       # or double-click run-tests.bat
-.
-un-tests.ps1 -Filter SetupChecks   # only the setup checks
+.\run-tests.ps1                       # or double-click run-tests.bat
+.\run-tests.ps1 -Filter SetupChecks   # only the setup checks
 ```
 
 It runs every EditMode test in batch mode and prints each failure, per-assembly counts and a PASSED/FAILED line; the exit code is 0 when everything passes. The first run imports the project and takes several minutes. It finds Unity in the usual Hub and standalone install folders; set `UNITY_EDITOR` to `Unity.exe` if yours is elsewhere.
